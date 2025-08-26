@@ -1,0 +1,53 @@
+# (1) Calendar
+# import calendar
+# year = 2006
+# month = 7
+# print(calendar.month(year,month))
+# (2) To Do List
+# tasks = []
+# while True:
+#     print("\nYour To Do List: ")
+#     for i,task in enumerate(tasks,start=1):
+#         print(f"{i}.{task}")
+#     print("\nOptions")
+#     print("1.Add a Task")
+#     print("2.Exit")
+#     choice = input("Enter your choice(1 or 2): ")
+#     if choice == "1":
+#         task = input("Enter a new task: ")
+#         tasks.append(task)
+#         print("Task added!")
+#     elif choice == "2":
+#         print("GoodBye!")
+#         break
+#     else:
+#         print("Invalid choice.Please enter(1 or 2): ")
+# (3) Currency Converter
+# print("Welcome to Currency Converter")
+# while True:
+#     print("\n Choose an option")
+#     print("1. USD to INR")
+#     print("2. INR to USD")
+#     print("3.Exit")
+#     choice = int(input("Enter your choice(1,2 or 3): "))
+#     if choice == 1:
+#         usd = float(input("Enter amount in USD: "))
+#         inr = usd * 83
+#         print(f"{usd} USD = {inr} INR")
+#     elif choice == 2:
+#         inr = float(input("Enter amount in INR: "))
+#         usd  = inr / 83
+#         print(f"{inr} INR = {usd:.2f} USD")
+#     elif choice == 3:
+#         print("Thanks for using Currency Converter.GoodBye!")
+#     else:
+#         print("Invalid Choice. Please enter option (1,2 or 3)"
+# (4) Alarm Clock
+# import time
+# alarm_time = input("Enter the alarm time in HH:MM format(24-Hour): ")
+# print(f"Alarm is set for {alarm_time}")
+# while True:
+#     current_time = time.strftime("%H:%M")
+#     if current_time == alarm_time:
+#         print("Time's Up! Wake Up!")
+#         break
